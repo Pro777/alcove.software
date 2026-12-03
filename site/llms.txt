@@ -7,7 +7,7 @@ Alcove is local-first search infrastructure.
 - AI optional, not mandatory.
 - Retrieval, not generation.
 
-Primary codebase: https://github.com/Spitfire-Cowboy/alcove
+Primary codebase: https://github.com/Pro777/alcove
 
 Audience pages:
 - Home (private prototype and recorded demo): https://alcove.software/home/

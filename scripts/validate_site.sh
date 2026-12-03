@@ -118,7 +118,7 @@ if ! grep -Eq '<loc>https://alcove\.software/federation/nodes\.sample\.json</loc
   exit 1
 fi
 
-if ! grep -Eq 'https://github.com/Spitfire-Cowboy/alcove' "$SITE_DIR/llms.txt"; then
+if ! grep -Eq 'https://github.com/Pro777/alcove' "$SITE_DIR/llms.txt"; then
   echo "llms.txt missing canonical codebase URL" >&2
   exit 1
 fi

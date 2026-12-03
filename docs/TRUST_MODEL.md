@@ -13,7 +13,7 @@ Alcove is local-first retrieval infrastructure.
 
 - `robots.txt`, `sitemap.xml`, and `llms.txt` are explicitly published.
 - Public docs describe boundaries and intended usage.
-- Canonical codebase points to `Spitfire-Cowboy/alcove`.
+- Canonical codebase points to `Pro777/alcove`.
 
 ## Out of scope for alcove.software
 

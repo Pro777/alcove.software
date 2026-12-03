@@ -18,7 +18,7 @@ async function handle(request) {
   }
   if (path.endsWith('/')) path += 'index.html'
   if (path === '') path = '/index.html'
-  const upstream = new URL('https://raw.githubusercontent.com/Spitfire-Cowboy/alcove.software/main/site' + path)
+  const upstream = new URL('https://raw.githubusercontent.com/Pro777/alcove.software/main/site' + path)
   upstream.searchParams.set('v', String(Date.now()))
   let resp
   try {
