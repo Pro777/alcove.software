@@ -2,7 +2,7 @@
 
 Alcove core install is handled in the main engine repository:
 
-- https://github.com/Spitfire-Cowboy/alcove
+- https://github.com/Pro777/alcove
 
 Recommended path for operators:
 
